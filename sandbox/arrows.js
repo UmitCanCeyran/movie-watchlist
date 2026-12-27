@@ -50,7 +50,7 @@ const clampBlock = (val, min, max) => {
 };
 console.log(clampBlock(15, 1, 10), clampBlock(-3, 1, 10), clampBlock(5, 1, 10)); // 10 1 5
 
-// 4. Original
+/* // 4. Original
 function getIdsOld(items) { return items.map(function(item) { return item.id; }); }
 
 // 4. Deine Arrow-Version:
@@ -60,4 +60,15 @@ const getIdsNew = (items) => items.map(function(item) {
 
 const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
 console.log(getIdsOld(list)); // [ 1, 2, 3 ]
-console.log(getIdsNew(list));    // soll auch: [ 1, 2, 3 ]
+console.log(getIdsNew(list));    // soll auch: [ 1, 2, 3 ] */
+
+
+// 4. Original
+function getIdsOld(items) { return items.map(function(item) { return item.id; }); }
+
+// 4. Deine Arrow-Version:
+const getIds = items => items.map(item => item.id);
+
+const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
+console.log(getIdsOld(list)); // [ 1, 2, 3 ]
+console.log(getIds(list));    // soll auch: [ 1, 2, 3 ]
