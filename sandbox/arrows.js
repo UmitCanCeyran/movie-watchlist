@@ -33,3 +33,12 @@ const formatEntryModern = (title, year) => `${title} (${year})`;
 console.log(formatEntryOld("Dune", 2021)); // Dune (2021)
 //console.log(formatEntryNew("Dune", 2021)); // Dune (2021)
 console.log(formatEntryModern("Dune", 2021)); // soll auch: Dune (2021)
+
+// 3. Original
+function clampOld(val, min, max) { if (val < min) return min; if (val > max) return max; return val; }
+
+// 3. Deine Arrow-Version:
+const clampNew = (val, min, max) => Math.max(min, Math.min(val, max));
+
+console.log(clampOld(15, 1, 10), clampOld(-3, 1, 10), clampOld(5, 1, 10)); // 10 1 5
+console.log(clampNew(15, 1, 10), clampNew(-3, 1, 10), clampNew(5, 1, 10)); // soll auch: 10 1 5
