@@ -72,3 +72,12 @@ const getIds = items => items.map(item => item.id);
 const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
 console.log(getIdsOld(list)); // [ 1, 2, 3 ]
 console.log(getIds(list));    // soll auch: [ 1, 2, 3 ]
+
+// 5. Original
+function buildMovieOld(title) { return { title: title, watched: false, rating: null }; }
+
+// 5. Deine Arrow-Version:
+const buildMovieNew = (title) => ({ title: title, watched: false, rating: null });  
+
+console.log(buildMovieOld("Dune")); // { title: 'Dune', watched: false, rating: null }
+console.log(buildMovieNew("Dune"));    // soll auch: dasselbe
