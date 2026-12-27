@@ -42,3 +42,22 @@ const clampNew = (val, min, max) => Math.max(min, Math.min(val, max));
 
 console.log(clampOld(15, 1, 10), clampOld(-3, 1, 10), clampOld(5, 1, 10)); // 10 1 5
 console.log(clampNew(15, 1, 10), clampNew(-3, 1, 10), clampNew(5, 1, 10)); // soll auch: 10 1 5
+
+const clampBlock = (val, min, max) => {
+  if (val < min) return min;
+  if (val > max) return max;
+  return val;
+};
+console.log(clampBlock(15, 1, 10), clampBlock(-3, 1, 10), clampBlock(5, 1, 10)); // 10 1 5
+
+// 4. Original
+function getIdsOld(items) { return items.map(function(item) { return item.id; }); }
+
+// 4. Deine Arrow-Version:
+const getIdsNew = (items) => items.map(function(item) { 
+    return item.id; 
+}); 
+
+const list = [{ id: 1 }, { id: 2 }, { id: 3 }];
+console.log(getIdsOld(list)); // [ 1, 2, 3 ]
+console.log(getIdsNew(list));    // soll auch: [ 1, 2, 3 ]
