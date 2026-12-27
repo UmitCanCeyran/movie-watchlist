@@ -17,3 +17,15 @@ console.log(isWatchedNew(inception), isWatchedNew(dune)); // true false
 
 console.log(isWatchedOld(inception), isWatchedOld(dune)); // true false
 console.log(isWatchedNew(inception), isWatchedNew(dune)); // soll auch: true false
+
+
+// 2. Original
+function formatEntryOld(title, year) { return title + " (" + year + ")"; }
+
+// 2. Deine Arrow-Version:
+const formatEntryNew = (title, year) => title + " (" + year + ")";
+
+
+
+console.log(formatEntryOld("Dune", 2021)); // Dune (2021)
+console.log(formatEntryNew("Dune", 2021)); // soll auch: Dune (2021)
